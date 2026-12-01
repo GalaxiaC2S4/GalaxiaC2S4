@@ -1,20 +1,29 @@
-<p align="center">
-  <img src="https://github.com/GalaxiaC2S4.png?size=200" width="128" height="128" alt="Logo GALAXIA">
-</p>
-
+<p align="center"><img src="https://github.com/GalaxiaC2S4.png?size=200" width="128" alt="GALAXIA logo"></p>
 <h1 align="center">GALAXIA</h1>
-<p align="center"><strong>Chapitre 2 · Saison 4 · Windows 14.60</strong></p>
+<p align="center"><strong>Chapter 2 · Season 4 · Europe first</strong></p>
+<p align="center">A community-driven exploration of the Fortnite 14.60 experience.</p>
 
-GALAXIA est un projet communautaire indépendant qui explore la compatibilité avec Fortnite Chapitre 2, Saison 4. Nous développons un lanceur Windows et les services nécessaires pour passer de la connexion à une partie.
+## Our vision / Notre vision
 
-### Où en est le projet ?
+GALAXIA is an independent fan project exploring compatibility with Fortnite Chapter 2 Season 4. Our initial community and intended testing region are Europe, with English and French communication.
 
-Le lanceur et les services de compte ont été testés localement. Le matchmaking fonctionne avec un hôte simulé. La prochaine étape est de valider la connexion au salon, puis une partie complète avec un client 14.60 autorisé et un hôte réel.
+GALAXIA est un projet communautaire indépendant consacré à la compatibilité avec Fortnite Chapitre 2 Saison 4. Notre communauté et notre région de test initiale sont européennes.
 
-### Contribuer
+## Development roadmap
 
-Tu connais C#, TypeScript, les serveurs de jeu ou les tests Windows ? Nous cherchons des personnes pour relire la documentation, améliorer les scénarios de test et partager des références publiques sur la compatibilité 14.60.
+- [x] Windows launcher and development installer
+- [x] Local account and authentication tests
+- [x] Matchmaking tested with a simulated host
+- [ ] Authorized 14.60 client compatibility
+- [ ] Real lobby and game server validation
+- [ ] European multiplayer testing, subject to permissions and readiness
 
-[Présente-toi ou propose ton aide sur GitHub](https://github.com/GalaxiaC2S4/GalaxiaC2S4/issues/new). Indique ce sur quoi tu aimerais contribuer.
+**Not playable yet.** No release date or public download is announced.
 
-*Projet de fans indépendant. Fortnite est une marque d’Epic Games, Inc. GALAXIA n’est ni affilié à Epic Games ni approuvé par Epic Games.*
+## Join the European community
+
+Developers, testers and nostalgic players: follow this profile, star this public community repository, or [introduce yourself](https://github.com/GalaxiaC2S4/GalaxiaC2S4/issues/new). Tell us your preferred language and what you would like to contribute. No personal information is required.
+
+Développeurs, testeurs et joueurs européens : suivez notre profil, ajoutez une étoile au dépôt communautaire ou présentez-vous dans les issues. Nous recherchons notamment des contributions en C#, TypeScript, documentation et tests Windows.
+
+*Independent fan project. Fortnite is a trademark of Epic Games, Inc. GALAXIA is not affiliated with or endorsed by Epic Games. Client and content permissions remain prerequisites.*
