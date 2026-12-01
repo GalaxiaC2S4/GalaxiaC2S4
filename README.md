@@ -3,6 +3,9 @@
 <p align="center"><strong>Chapter 2 · Season 4 · Europe first</strong></p>
 <p align="center">A community-driven exploration of the Fortnite 14.60 experience.</p>
 
+> **Aide recherchée / Help wanted · Windows 14.60**
+> Vous connaissez une configuration documentée pour connecter un client Windows 14.60 autorisé à un serveur externe ? [Répondez dans l’issue GALAXIA #1](https://github.com/GalaxiaC2S4/GalaxiaC2S4/issues/1). English replies welcome.
+
 ## Our vision / Notre vision
 
 GALAXIA is an independent fan project exploring compatibility with Fortnite Chapter 2 Season 4. Our initial community and intended testing region are Europe, with English and French communication.
